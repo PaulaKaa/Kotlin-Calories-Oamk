@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CalorieApp</string>
+    <string name="calories">Calories</string>
+    <string name="select_intensity">Select intensity</string>
+    <string name="enter_weight">Enter weight</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+</resources>
